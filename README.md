@@ -2,7 +2,7 @@
 
 A Socratic chess trainer built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, a client-side **Stockfish 17.1 WASM** Web Worker, **`chess.js`**, **`react-chessboard`**, and optional **Gemini / OpenAI** coaching.
 
-**Live Demo:** [https://your-vercel-app.vercel.app](https://your-vercel-app.vercel.app) <!-- Replace with your deployed Vercel URL -->
+**Live Demo:** [https://ai-chess-coach-alpha.vercel.app/](https://ai-chess-coach-alpha.vercel.app/)
 
 ---
 
