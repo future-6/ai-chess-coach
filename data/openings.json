@@ -1,0 +1,1456 @@
+[
+  {
+    "eco": "B00",
+    "name": "King's Pawn Opening",
+    "moves": [
+      "e4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "idea": "Claim central space immediately and open diagonals for the queen and light-squared bishop.",
+    "replies": [
+      {
+        "move": "e5",
+        "name": "Open Game",
+        "plan": "Mirror the central claim and fight symmetrically for key central squares."
+      },
+      {
+        "move": "c5",
+        "name": "Sicilian Defense",
+        "plan": "Challenge the center asymmetrically from the flank to create dynamic counterplay."
+      },
+      {
+        "move": "e6",
+        "name": "French Defense",
+        "plan": "Build a resilient pawn chain and prepare a timed central counterstrike."
+      }
+    ]
+  },
+  {
+    "eco": "C20",
+    "name": "Open Game",
+    "moves": [
+      "e4",
+      "e5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Both sides contest the center classically and aim for rapid minor-piece development and king safety.",
+    "replies": [
+      {
+        "move": "Nf3",
+        "name": "King's Knight Opening",
+        "plan": "Develop with tempo by putting immediate pressure on Black's central pawn."
+      },
+      {
+        "move": "Nc3",
+        "name": "Vienna Game",
+        "plan": "Support the center flexibly while keeping kingside pawn breaks open."
+      },
+      {
+        "move": "Bc4",
+        "name": "Bishop's Opening",
+        "plan": "Aim directly at the vulnerable kingside pawn near the enemy king."
+      }
+    ]
+  },
+  {
+    "eco": "C21",
+    "name": "Center Game",
+    "moves": [
+      "e4",
+      "e5",
+      "d4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. d4 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+    "idea": "Blast open the center early, aiming to seize lead in development despite tempting the queen out.",
+    "replies": [
+      {
+        "move": "exd4",
+        "name": "Accepted",
+        "plan": "Open central files and challenge White's queen if it recaptures early."
+      },
+      {
+        "move": "Nc6",
+        "name": "Hold the Center",
+        "plan": "Keep development smooth without releasing the central tension yet."
+      }
+    ]
+  },
+  {
+    "eco": "C23",
+    "name": "Bishop's Opening",
+    "moves": [
+      "e4",
+      "e5",
+      "Bc4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Bc4 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/2B1P3/8/PPPP1PPP/RNBQK1NR b KQkq - 1 2",
+    "idea": "Develop actively toward the kingside while keeping the kingside pawn advance flexible.",
+    "replies": [
+      {
+        "move": "Nf6",
+        "name": "Berlin Counterattack",
+        "plan": "Develop rapidly while probing White's undefended central pawn."
+      },
+      {
+        "move": "Bc5",
+        "name": "Symmetrical Setup",
+        "plan": "Develop smoothly and contest the same central diagonal."
+      },
+      {
+        "move": "Nc6",
+        "name": "Solid Development",
+        "plan": "Reinforce the center while preparing flexible kingside development."
+      }
+    ]
+  },
+  {
+    "eco": "C25",
+    "name": "Vienna Game",
+    "moves": [
+      "e4",
+      "e5",
+      "Nc3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nc3 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2",
+    "idea": "Develop the queenside knight first to overprotect the center and prepare an eventual flank attack.",
+    "replies": [
+      {
+        "move": "Nf6",
+        "name": "Falkbeer Variation",
+        "plan": "Counterattack centrally and discourage White's aggressive pawn push."
+      },
+      {
+        "move": "Nc6",
+        "name": "Max Lange Defense",
+        "plan": "Keep symmetrical development and meet a flank strike with central counterplay."
+      }
+    ]
+  },
+  {
+    "eco": "C30",
+    "name": "King's Gambit",
+    "moves": [
+      "e4",
+      "e5",
+      "f4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. f4 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2",
+    "idea": "Offer a flank pawn to deflect Black's center, open a kingside file, and launch a fast attack.",
+    "replies": [
+      {
+        "move": "exf4",
+        "name": "King's Gambit Accepted",
+        "plan": "Accept the pawn and prepare to blunt White's kingside momentum with solid defense."
+      },
+      {
+        "move": "d5",
+        "name": "Falkbeer Countergambit",
+        "plan": "Strike back in the center immediately before White coordinates an attack."
+      },
+      {
+        "move": "Bc5",
+        "name": "Classical Declined",
+        "plan": "Target White's exposed kingside diagonal and prevent easy castling."
+      }
+    ]
+  },
+  {
+    "eco": "C40",
+    "name": "King's Knight Opening",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 *",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+    "idea": "Develop a knight toward the center with tempo, attacking Black's unguarded central pawn.",
+    "replies": [
+      {
+        "move": "Nc6",
+        "name": "Classical Defense",
+        "plan": "Defend the center cleanly with natural piece development."
+      },
+      {
+        "move": "Nf6",
+        "name": "Petroff Defense",
+        "plan": "Ignore defense in favor of symmetrical counterpressure on White's pawn."
+      },
+      {
+        "move": "d6",
+        "name": "Philidor Defense",
+        "plan": "Support the center with pawns, trading some mobility for solidity."
+      }
+    ]
+  },
+  {
+    "eco": "C41",
+    "name": "Philidor Defense",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "d6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 d6 *",
+    "fen": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+    "idea": "A sturdy central fortress using pawns, though it temporarily cramps the dark-squared bishop.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Main Line Push",
+        "plan": "Seize maximum central space and open lines while Black is slightly cramped."
+      },
+      {
+        "move": "Bc4",
+        "name": "Developing Setup",
+        "plan": "Target the soft kingside diagonal and prepare rapid castling."
+      }
+    ]
+  },
+  {
+    "eco": "C42",
+    "name": "Petroff Defense",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nf6 *",
+    "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+    "idea": "A rock-solid counterattacking defense aiming for equality through symmetry and active defense.",
+    "replies": [
+      {
+        "move": "Nxe5",
+        "name": "Classical Capture",
+        "plan": "Take the pawn and prepare to challenge Black's counter-capture with central tempo."
+      },
+      {
+        "move": "d4",
+        "name": "Modern Attack",
+        "plan": "Open the center quickly to fight for an active initiative."
+      }
+    ]
+  },
+  {
+    "eco": "C44",
+    "name": "Scotch Game",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "d4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. d4 *",
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+    "idea": "Resolve central tension early to win space and give White's pieces immediate open diagonals.",
+    "replies": [
+      {
+        "move": "exd4",
+        "name": "Main Line",
+        "plan": "Release tension cleanly and prepare rapid counterplay against White's centralized pieces."
+      }
+    ]
+  },
+  {
+    "eco": "C45",
+    "name": "Scotch Game (Main Line)",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "d4",
+      "exd4",
+      "Nxd4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 *",
+    "fen": "r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+    "idea": "White grabs an open center and fast development; Black counters with active piece play.",
+    "replies": [
+      {
+        "move": "Bc5",
+        "name": "Classical Scotch",
+        "plan": "Pressurize the centralized knight and develop rapidly toward the kingside."
+      },
+      {
+        "move": "Nf6",
+        "name": "Schmidt Variation",
+        "plan": "Attack the central pawn immediately to force White to declare a plan."
+      }
+    ]
+  },
+  {
+    "eco": "C47",
+    "name": "Four Knights Game",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Nc3",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 *",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 4 4",
+    "idea": "Harmonious, classical development where both sides prioritize central control and king safety.",
+    "replies": [
+      {
+        "move": "Bb5",
+        "name": "Spanish Four Knights",
+        "plan": "Pin or pressure the knight supporting Black's center for long-term tension."
+      },
+      {
+        "move": "d4",
+        "name": "Scotch Four Knights",
+        "plan": "Break open the center immediately for a lively tactical battle."
+      },
+      {
+        "move": "Bc4",
+        "name": "Italian Four Knights",
+        "plan": "Aim at the kingside while keeping central structures flexible."
+      }
+    ]
+  },
+  {
+    "eco": "C50",
+    "name": "Italian Game",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 *",
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "idea": "Develop swiftly, contest the center, and pressure the vulnerable pawn guarding Black's king.",
+    "replies": [
+      {
+        "move": "Bc5",
+        "name": "Giuoco Piano",
+        "plan": "Develop symmetrically and fight for central control and safe castling."
+      },
+      {
+        "move": "Nf6",
+        "name": "Two Knights Defense",
+        "plan": "Counterattack White's center aggressively instead of defending passively."
+      },
+      {
+        "move": "Be7",
+        "name": "Hungarian Defense",
+        "plan": "Stay ultra-solid and avoid early tactical complications."
+      }
+    ]
+  },
+  {
+    "eco": "C51",
+    "name": "Evans Gambit",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Bc5",
+      "b4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 *",
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R b KQkq - 0 4",
+    "idea": "Sacrifice a queenside pawn to deflect the bishop, gain huge central tempo, and open lines at Black's king.",
+    "replies": [
+      {
+        "move": "Bxb4",
+        "name": "Accepted",
+        "plan": "Grab the pawn and retreat calmly once White begins expanding in the center."
+      },
+      {
+        "move": "Bb6",
+        "name": "Declined",
+        "plan": "Keep the bishop safe on a strong diagonal and deny White immediate tempo."
+      }
+    ]
+  },
+  {
+    "eco": "C53",
+    "name": "Giuoco Piano",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Bc5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 *",
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "idea": "Classical Italian struggle focused on careful central maneuvering, piece harmony, and timely pawn breaks.",
+    "replies": [
+      {
+        "move": "c3",
+        "name": "Main Line Center Build",
+        "plan": "Prepare a strong central pawn advance with lasting support."
+      },
+      {
+        "move": "d3",
+        "name": "Giuoco Pianissimo",
+        "plan": "Build slowly and safely, steering into a rich middlegame maneuver battle."
+      },
+      {
+        "move": "O-O",
+        "name": "Fast Castling",
+        "plan": "Secure the king early while keeping central plans flexible."
+      }
+    ]
+  },
+  {
+    "eco": "C55",
+    "name": "Two Knights Defense",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 *",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "idea": "Black invites sharp tactics right away by counterattacking White's center before developing the bishop.",
+    "replies": [
+      {
+        "move": "Ng5",
+        "name": "Aggressive Attack",
+        "plan": "Pile double pressure onto the weak kingside pawn near the enemy king."
+      },
+      {
+        "move": "d3",
+        "name": "Modern Italian",
+        "plan": "Play solidly and defend the center without rushing into wild sacrifices."
+      },
+      {
+        "move": "d4",
+        "name": "Central Strike",
+        "plan": "Rip open lines immediately while Black's king is still uncastled."
+      }
+    ]
+  },
+  {
+    "eco": "C60",
+    "name": "Ruy Lopez (Spanish Opening)",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 *",
+    "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "idea": "Apply lasting positional pressure against the defender of Black's center and prepare a central stronghold.",
+    "replies": [
+      {
+        "move": "a6",
+        "name": "Morphy Defense",
+        "plan": "Ask the bishop its intentions right away and gain flexible queenside space."
+      },
+      {
+        "move": "Nf6",
+        "name": "Berlin Defense",
+        "plan": "Aim for a famously resilient endgame or solid central counterpressure."
+      },
+      {
+        "move": "Bc5",
+        "name": "Classical Defense",
+        "plan": "Activate the bishop early toward the center and kingside."
+      }
+    ]
+  },
+  {
+    "eco": "C65",
+    "name": "Ruy Lopez — Berlin Defense",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 *",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "idea": "Black challenges White's center directly, often steering toward resilient, technically demanding positions.",
+    "replies": [
+      {
+        "move": "O-O",
+        "name": "Berlin Main Line",
+        "plan": "Shelter the king and accept sharp central tactics down the open file."
+      },
+      {
+        "move": "d3",
+        "name": "Anti-Berlin",
+        "plan": "Keep queens on the board and play a slower strategic battle."
+      }
+    ]
+  },
+  {
+    "eco": "C68",
+    "name": "Ruy Lopez — Exchange Variation",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5",
+      "a6",
+      "Bxc6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 *",
+    "fen": "r1bqkbnr/1ppp1ppp/p1B5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+    "idea": "Trade the bishop early to damage Black's queenside pawn structure, creating a structural endgame edge.",
+    "replies": [
+      {
+        "move": "dxc6",
+        "name": "Open Lines",
+        "plan": "Recapture toward the center to free both bishops for dynamic compensation."
+      }
+    ]
+  },
+  {
+    "eco": "C70",
+    "name": "Ruy Lopez — Morphy Defense",
+    "moves": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bb5",
+      "a6",
+      "Ba4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 *",
+    "fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
+    "idea": "Preserve the bishop's pinning tension while keeping the option to retreat safely to the queenside.",
+    "replies": [
+      {
+        "move": "Nf6",
+        "name": "Closed / Open Lines",
+        "plan": "Develop actively and counterattack White's center immediately."
+      },
+      {
+        "move": "b5",
+        "name": "Noah's Ark Prep",
+        "plan": "Push the bishop back and claim queenside space right away."
+      }
+    ]
+  },
+  {
+    "eco": "B20",
+    "name": "Sicilian Defense",
+    "moves": [
+      "e4",
+      "c5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 *",
+    "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "The most fighting answer to the king's pawn: Black creates an imbalanced center to play for a win.",
+    "replies": [
+      {
+        "move": "Nf3",
+        "name": "Open Sicilian Prep",
+        "plan": "Develop naturally and prepare to break the center open with a pawn push."
+      },
+      {
+        "move": "Nc3",
+        "name": "Closed Sicilian",
+        "plan": "Steer into a slower maneuvering battle with kingside attacking prospects."
+      },
+      {
+        "move": "c3",
+        "name": "Alapin Variation",
+        "plan": "Prepare a strong pawn center and deny Black usual Sicilian counterplay."
+      }
+    ]
+  },
+  {
+    "eco": "B22",
+    "name": "Sicilian Defense — Alapin Variation",
+    "moves": [
+      "e4",
+      "c5",
+      "c3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. c3 *",
+    "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 2",
+    "idea": "White avoids mainline theory and prepares to build an imposing two-pawn central duo.",
+    "replies": [
+      {
+        "move": "Nf6",
+        "name": "Immediate Counterattack",
+        "plan": "Attack the central pawn before White can consolidate cleanly."
+      },
+      {
+        "move": "d5",
+        "name": "Central Strike",
+        "plan": "Challenge White's center right away to equalize actively."
+      }
+    ]
+  },
+  {
+    "eco": "B23",
+    "name": "Sicilian Defense — Closed Variation",
+    "moves": [
+      "e4",
+      "c5",
+      "Nc3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. Nc3 *",
+    "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2",
+    "idea": "Keep the center closed early and build a kingside storm with fianchettoed bishop harmony.",
+    "replies": [
+      {
+        "move": "Nc6",
+        "name": "Main Setup",
+        "plan": "Control central dark squares and prepare queenside expansion."
+      },
+      {
+        "move": "e6",
+        "name": "Flexible Central Control",
+        "plan": "Keep options open for a future central pawn break."
+      }
+    ]
+  },
+  {
+    "eco": "B30",
+    "name": "Sicilian Defense — Rossolimo Setup",
+    "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "Nc6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. Nf3 Nc6 *",
+    "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+    "idea": "Black fights for central light squares while keeping options flexible between several Sicilian systems.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Open Sicilian",
+        "plan": "Blast open the center and seek a sharp attacking lead in development."
+      },
+      {
+        "move": "Bb5",
+        "name": "Rossolimo Attack",
+        "plan": "Target the knight early to disrupt Black's pawn structure."
+      }
+    ]
+  },
+  {
+    "eco": "B50",
+    "name": "Sicilian Defense — Open Line Prep",
+    "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "d6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. Nf3 d6 *",
+    "fen": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+    "idea": "Black keeps the center restrained while preparing to unleash queenside counterplay along the half-open file.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Open Sicilian",
+        "plan": "Accept the challenge and enter a sharp, imbalanced central fight."
+      },
+      {
+        "move": "Bb5+",
+        "name": "Moscow Variation",
+        "plan": "Check early to slow Black's plans and aim for positional stability."
+      }
+    ]
+  },
+  {
+    "eco": "B70",
+    "name": "Sicilian Defense — Dragon Variation",
+    "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "d6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nf6",
+      "Nc3",
+      "g6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 *",
+    "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+    "idea": "Black aims a fianchettoed bishop like a laser across the center and toward White's queenside.",
+    "replies": [
+      {
+        "move": "Be3",
+        "name": "Yugoslav Attack",
+        "plan": "Prepare opposite-side castling and an all-out kingside pawn storm."
+      },
+      {
+        "move": "Be2",
+        "name": "Classical Dragon",
+        "plan": "Castle kingside calmly and play for central positional pressure."
+      }
+    ]
+  },
+  {
+    "eco": "B90",
+    "name": "Sicilian Defense — Najdorf Variation",
+    "moves": [
+      "e4",
+      "c5",
+      "Nf3",
+      "d6",
+      "d4",
+      "cxd4",
+      "Nxd4",
+      "Nf6",
+      "Nc3",
+      "a6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 *",
+    "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+    "idea": "Ultra-flexible modern masterpiece that stops enemy piece jumps and prepares queenside expansion.",
+    "replies": [
+      {
+        "move": "Be3",
+        "name": "English Attack",
+        "plan": "Coordinate queenside castling with a vigorous kingside attack."
+      },
+      {
+        "move": "Bg5",
+        "name": "Sharp Main Line",
+        "plan": "Create immediate concrete pressure on Black's central defender."
+      },
+      {
+        "move": "Be2",
+        "name": "Classical Setup",
+        "plan": "Prioritize safe king shelter and steady central pressure."
+      }
+    ]
+  },
+  {
+    "eco": "C00",
+    "name": "French Defense",
+    "moves": [
+      "e4",
+      "e6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e6 *",
+    "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Invite White to build a big center, then undermine its base with timely pawn strikes.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Classical Response",
+        "plan": "Claim a strong pawn duo across the center while space allows."
+      },
+      {
+        "move": "d3",
+        "name": "King's Indian Attack",
+        "plan": "Play solidly and prepare a long-term kingside attacking buildup."
+      }
+    ]
+  },
+  {
+    "eco": "C02",
+    "name": "French Defense — Advance Variation",
+    "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5",
+      "e5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e6 2. d4 d5 3. e5 *",
+    "fen": "rnbqkbnr/ppp2ppp/4p3/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+    "idea": "White locks the center to grab kingside space; Black immediately attacks the base of White's pawn chain.",
+    "replies": [
+      {
+        "move": "c5",
+        "name": "Main Break",
+        "plan": "Put immediate strain on the base of White's central chain."
+      },
+      {
+        "move": "Bd7",
+        "name": "Bad Bishop Trade",
+        "plan": "Look to trade off the cramped light-squared bishop over time."
+      }
+    ]
+  },
+  {
+    "eco": "C10",
+    "name": "French Defense — Classical / Rubinstein",
+    "moves": [
+      "e4",
+      "e6",
+      "d4",
+      "d5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e6 2. d4 d5 *",
+    "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+    "idea": "Black challenges White's center head-on and prepares to turn the locked structure into a counterattacking spring.",
+    "replies": [
+      {
+        "move": "Nc3",
+        "name": "Classical Main Line",
+        "plan": "Defend the center actively while keeping pieces ready for kingside play."
+      },
+      {
+        "move": "Nd2",
+        "name": "Tarrasch Variation",
+        "plan": "Defend flexibly without blocking the queenside pawn push."
+      },
+      {
+        "move": "exd5",
+        "name": "Exchange Variation",
+        "plan": "Release tension early for an open, balanced middlegame."
+      }
+    ]
+  },
+  {
+    "eco": "B10",
+    "name": "Caro-Kann Defense",
+    "moves": [
+      "e4",
+      "c6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c6 *",
+    "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Prepare a central challenge while keeping the light-squared bishop free outside the pawn chain.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Claim the Center",
+        "plan": "Seize maximum space and welcome a solid central clash."
+      },
+      {
+        "move": "Nc3",
+        "name": "Flexible Knight",
+        "plan": "Develop quickly while keeping pawn structure options open."
+      }
+    ]
+  },
+  {
+    "eco": "B12",
+    "name": "Caro-Kann — Advance Variation",
+    "moves": [
+      "e4",
+      "c6",
+      "d4",
+      "d5",
+      "e5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 c6 2. d4 d5 3. e5 *",
+    "fen": "rnbqkbnr/pp2pppp/2p5/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
+    "idea": "White seizes space and clamps down; Black develops the light-squared bishop freely before contesting the chain.",
+    "replies": [
+      {
+        "move": "Bf5",
+        "name": "Classical Setup",
+        "plan": "Activate the light-squared bishop outside the chain before closing it."
+      },
+      {
+        "move": "c5",
+        "name": "Botvinnik-Carls",
+        "plan": "Strike the pawn chain immediately for sharp dynamic play."
+      }
+    ]
+  },
+  {
+    "eco": "B01",
+    "name": "Scandinavian Defense",
+    "moves": [
+      "e4",
+      "d5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 d5 *",
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Challenge the center on move one and clear central diagonals immediately, risking early queen tempo loss.",
+    "replies": [
+      {
+        "move": "exd5",
+        "name": "Main Capture",
+        "plan": "Open the center and look to gain tempi against Black's early queen."
+      }
+    ]
+  },
+  {
+    "eco": "B06",
+    "name": "Modern Defense",
+    "moves": [
+      "e4",
+      "g6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 g6 *",
+    "fen": "rnbqkbnr/pppppp1p/6p1/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Let White build an imposing center first, then undermine it from afar with a fianchettoed bishop.",
+    "replies": [
+      {
+        "move": "d4",
+        "name": "Full Center",
+        "plan": "Take the open central space while developing smoothly."
+      }
+    ]
+  },
+  {
+    "eco": "B07",
+    "name": "Pirc Defense",
+    "moves": [
+      "e4",
+      "d6",
+      "d4",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 d6 2. d4 Nf6 *",
+    "fen": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 1 3",
+    "idea": "Hypermodern counterattacking setup: invite White's center forward, then hit it from the flanks.",
+    "replies": [
+      {
+        "move": "Nc3",
+        "name": "Classical Defense",
+        "plan": "Defend the center cleanly and keep strong space."
+      },
+      {
+        "move": "f3",
+        "name": "150 / Austrian Prep",
+        "plan": "Reinforce the center firmly and prepare a kingside assault."
+      }
+    ]
+  },
+  {
+    "eco": "B02",
+    "name": "Alekhine's Defense",
+    "moves": [
+      "e4",
+      "Nf6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 Nf6 *",
+    "fen": "rnbqkb1r/pppppppp/5n2/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2",
+    "idea": "Provoke White's pawns forward to become targets that Black can undermine with coordinated piece fire.",
+    "replies": [
+      {
+        "move": "e5",
+        "name": "Chase the Knight",
+        "plan": "Gain immediate central space while nudging the knight off balance."
+      },
+      {
+        "move": "Nc3",
+        "name": "Conservative",
+        "plan": "Simply defend the center and keep a classical, low-risk game."
+      }
+    ]
+  },
+  {
+    "eco": "A40",
+    "name": "Queen's Pawn Opening",
+    "moves": [
+      "d4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 *",
+    "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+    "idea": "Claim protected central space immediately; unlike the king's pawn, this pawn starts defended by the queen.",
+    "replies": [
+      {
+        "move": "d5",
+        "name": "Closed Game",
+        "plan": "Stop White from building a free central duo and stake out equal space."
+      },
+      {
+        "move": "Nf6",
+        "name": "Indian Defense",
+        "plan": "Prevent immediate central expansion flexibly while keeping structures fluid."
+      }
+    ]
+  },
+  {
+    "eco": "D00",
+    "name": "Closed Game",
+    "moves": [
+      "d4",
+      "d5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 *",
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Solid strategic battleground where tension in the center builds slowly before tactical breaks erupt.",
+    "replies": [
+      {
+        "move": "c4",
+        "name": "Queen's Gambit",
+        "plan": "Challenge Black's central anchor immediately with a flank pawn offer."
+      },
+      {
+        "move": "Bf4",
+        "name": "London System",
+        "plan": "Build a reliable triangular pawn pyramid with quick minor-piece harmony."
+      },
+      {
+        "move": "Nf3",
+        "name": "Flexible Development",
+        "plan": "Develop calmly and wait to commit central flank pawns."
+      }
+    ]
+  },
+  {
+    "eco": "D02",
+    "name": "London System",
+    "moves": [
+      "d4",
+      "d5",
+      "Nf3",
+      "Nf6",
+      "Bf4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 2. Nf3 Nf6 3. Bf4 *",
+    "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+    "idea": "A remarkably dependable system that develops the dark-squared bishop early behind a rock-solid pawn pyramid.",
+    "replies": [
+      {
+        "move": "c5",
+        "name": "Challenge the Base",
+        "plan": "Strike directly at White's central structure before it settles."
+      },
+      {
+        "move": "e6",
+        "name": "Solid Symmetry",
+        "plan": "Prepare kingside castling and flexible central counterplay."
+      },
+      {
+        "move": "Bf5",
+        "name": "Mirror Setup",
+        "plan": "Equalize piece activity and contest the same central diagonal."
+      }
+    ]
+  },
+  {
+    "eco": "D06",
+    "name": "Queen's Gambit",
+    "moves": [
+      "d4",
+      "d5",
+      "c4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 2. c4 *",
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+    "idea": "Deflect Black's central pawn using a flank pawn offer to fight for greater central control and space.",
+    "replies": [
+      {
+        "move": "e6",
+        "name": "Queen's Gambit Declined",
+        "plan": "Hold the center firmly with pawns, keeping risks very low."
+      },
+      {
+        "move": "c6",
+        "name": "Slav Defense",
+        "plan": "Reinforce the center while keeping the light-squared bishop unblocked."
+      },
+      {
+        "move": "dxc4",
+        "name": "Queen's Gambit Accepted",
+        "plan": "Take the pawn temporarily and prepare active central counterplay."
+      }
+    ]
+  },
+  {
+    "eco": "D10",
+    "name": "Slav Defense",
+    "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "c6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 2. c4 c6 *",
+    "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "idea": "One of the sturdier answers to the Queen's Gambit—defends solidly without locking in the light-squared bishop.",
+    "replies": [
+      {
+        "move": "Nf3",
+        "name": "Main Development",
+        "plan": "Maintain central tension and keep flexible control over the center."
+      },
+      {
+        "move": "Nc3",
+        "name": "Pressure Center",
+        "plan": "Add pressure quickly to contest the key dark central squares."
+      }
+    ]
+  },
+  {
+    "eco": "D20",
+    "name": "Queen's Gambit Accepted",
+    "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "dxc4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 2. c4 dxc4 *",
+    "fen": "rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "idea": "Release central tension early and aim to neutralize White's space with fast, lively piece development.",
+    "replies": [
+      {
+        "move": "Nf3",
+        "name": "Main Line",
+        "plan": "Stop Black's central push and prepare to regain the pawn calmly."
+      },
+      {
+        "move": "e4",
+        "name": "Central Expansion",
+        "plan": "Grab the entire center while the pawn is still on the flank."
+      }
+    ]
+  },
+  {
+    "eco": "D30",
+    "name": "Queen's Gambit Declined",
+    "moves": [
+      "d4",
+      "d5",
+      "c4",
+      "e6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 2. c4 e6 *",
+    "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "idea": "Classical cornerstone of chess: Black maintains a durable central anchor while preparing smooth kingside safety.",
+    "replies": [
+      {
+        "move": "Nc3",
+        "name": "Classical Pressure",
+        "plan": "Increase central tension and keep the option of central trades open."
+      },
+      {
+        "move": "Nf3",
+        "name": "Flexible Order",
+        "plan": "Develop peacefully and avoid early sharp sideline traps."
+      }
+    ]
+  },
+  {
+    "eco": "D80",
+    "name": "Grünfeld Defense",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6",
+      "Nc3",
+      "d5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 g6 3. Nc3 d5 *",
+    "fen": "rnbqkb1r/ppp1pp1p/5np1/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 4",
+    "idea": "Hypermodern firework: allow White a big center, then bombard it with rapid piece activity and bishop pressure.",
+    "replies": [
+      {
+        "move": "cxd5",
+        "name": "Exchange Variation",
+        "plan": "Build an enormous pawn center and dare Black to knock it down."
+      },
+      {
+        "move": "Nf3",
+        "name": "Calm Approach",
+        "plan": "Keep central tension high without giving Black easy counterplay targets."
+      }
+    ]
+  },
+  {
+    "eco": "E00",
+    "name": "Catalan Opening",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "g3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 e6 3. g3 *",
+    "fen": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/6P1/PP2PP1P/RNBQKBNR b KQkq - 0 3",
+    "idea": "Combine the Queen's Gambit with a fianchettoed bishop exerting relentless long-range pressure across the board.",
+    "replies": [
+      {
+        "move": "d5",
+        "name": "Classical Catalan",
+        "plan": "Stake out the center calmly and neutralize the long diagonal."
+      },
+      {
+        "move": "Bb4+",
+        "name": "Check Interruption",
+        "plan": "Disrupt White's harmonious setup and fight for quick piece trades."
+      }
+    ]
+  },
+  {
+    "eco": "E20",
+    "name": "Nimzo-Indian Defense",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "Nc3",
+      "Bb4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 *",
+    "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+    "idea": "Clamp down immediately on the central light squares by pinning White's developing knight.",
+    "replies": [
+      {
+        "move": "e3",
+        "name": "Rubinstein System",
+        "plan": "Prepare smooth kingside development while accepting modest structural tension."
+      },
+      {
+        "move": "Qc2",
+        "name": "Classical Line",
+        "plan": "Prevent doubled pawns and contest the center solidly."
+      },
+      {
+        "move": "f3",
+        "name": "Sämisch Prep",
+        "plan": "Prepare an ambitious central push with aggressive attacking flair."
+      }
+    ]
+  },
+  {
+    "eco": "E12",
+    "name": "Queen's Indian Defense",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "e6",
+      "Nf3",
+      "b6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 e6 3. Nf3 b6 *",
+    "fen": "rnbqkb1r/p1pp1ppp/1p2pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 4",
+    "idea": "Control the central light squares from afar with a fianchettoed bishop while keeping the pawn chain elastic.",
+    "replies": [
+      {
+        "move": "g3",
+        "name": "Fianchetto Main Line",
+        "plan": "Contest the same long diagonal for lasting positional balance."
+      },
+      {
+        "move": "a3",
+        "name": "Petrosian System",
+        "plan": "Take away the active bishop check square and fight for central space."
+      }
+    ]
+  },
+  {
+    "eco": "E60",
+    "name": "King's Indian Defense",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 g6 *",
+    "fen": "rnbqkb1r/pppppp1p/5np1/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "idea": "Yield the center early, castle swiftly, and launch a ferocious kingside counterattack once chains lock.",
+    "replies": [
+      {
+        "move": "Nc3",
+        "name": "Main Battle",
+        "plan": "Expand aggressively in the center and prepare a queenside breakthrough."
+      },
+      {
+        "move": "g3",
+        "name": "Fianchetto System",
+        "plan": "Neutralize Black's dark-squared bishop and play a patient positional game."
+      }
+    ]
+  },
+  {
+    "eco": "E70",
+    "name": "King's Indian — Classical Setup",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "g6",
+      "Nc3",
+      "Bg7",
+      "e4",
+      "d6"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 *",
+    "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+    "idea": "Opposite-wing warfare looms: White rolls down the queenside while Black primes a kingside pawn storm.",
+    "replies": [
+      {
+        "move": "Nf3",
+        "name": "Classical Main Line",
+        "plan": "Complete natural development before expanding aggressively on the queenside."
+      },
+      {
+        "move": "f3",
+        "name": "Sämisch Attack",
+        "plan": "Lock down the kingside center and prepare a sharp pawn assault."
+      }
+    ]
+  },
+  {
+    "eco": "A57",
+    "name": "Benko Gambit",
+    "moves": [
+      "d4",
+      "Nf6",
+      "c4",
+      "c5",
+      "d5",
+      "b5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 Nf6 2. c4 c5 3. d5 b5 *",
+    "fen": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+    "idea": "Offer a queenside pawn for permanent open files and crushing long-term positional pressure.",
+    "replies": [
+      {
+        "move": "cxb5",
+        "name": "Accepted",
+        "plan": "Accept the challenge and work carefully to neutralize Black's open-file pressure."
+      }
+    ]
+  },
+  {
+    "eco": "A80",
+    "name": "Dutch Defense",
+    "moves": [
+      "d4",
+      "f5"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 f5 *",
+    "fen": "rnbqkbnr/ppppp1pp/8/5p2/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+    "idea": "Immediately grab kingside space and fight asymmetrically for control of key central dark squares.",
+    "replies": [
+      {
+        "move": "c4",
+        "name": "Main Expansion",
+        "plan": "Gain queenside and central space while probing Black's loosened kingside."
+      },
+      {
+        "move": "g3",
+        "name": "Fianchetto Line",
+        "plan": "Target the weakened long diagonal toward Black's future king shelter."
+      }
+    ]
+  },
+  {
+    "eco": "A10",
+    "name": "English Opening",
+    "moves": [
+      "c4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. c4 *",
+    "fen": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq - 0 1",
+    "idea": "A supple flank opening controlling the center from the side and rich in strategic transpositions.",
+    "replies": [
+      {
+        "move": "e5",
+        "name": "Reversed Sicilian",
+        "plan": "Claim central space immediately and play an aggressive mirror game."
+      },
+      {
+        "move": "c5",
+        "name": "Symmetrical English",
+        "plan": "Keep the balance tightly coiled with harmonious development."
+      },
+      {
+        "move": "Nf6",
+        "name": "Flexible Indian",
+        "plan": "Develop safely before committing the central pawns."
+      }
+    ]
+  },
+  {
+    "eco": "A04",
+    "name": "Réti Opening",
+    "moves": [
+      "Nf3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. Nf3 *",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1",
+    "idea": "Hypermodern versatility: control central squares with pieces first before deciding where pawns belong.",
+    "replies": [
+      {
+        "move": "d5",
+        "name": "Classical Center",
+        "plan": "Occupy the center immediately while keeping piece development clean."
+      },
+      {
+        "move": "Nf6",
+        "name": "Flexible Reply",
+        "plan": "Mirror White's restraint and retain full structural flexibility."
+      },
+      {
+        "move": "c5",
+        "name": "Flank Challenge",
+        "plan": "Contest key central squares symmetrically from the side."
+      }
+    ]
+  },
+  {
+    "eco": "A02",
+    "name": "Bird's Opening",
+    "moves": [
+      "f4"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. f4 *",
+    "fen": "rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1",
+    "idea": "Seize kingside space early and control key dark central squares, accepting slight exposure near the king.",
+    "replies": [
+      {
+        "move": "d5",
+        "name": "Classical Response",
+        "plan": "Establish a calm central foothold before targeting White's loose kingside."
+      },
+      {
+        "move": "e5",
+        "name": "From's Gambit",
+        "plan": "Sacrifice a pawn to tear open diagonals against White's uncastled king."
+      }
+    ]
+  },
+  {
+    "eco": "A07",
+    "name": "King's Indian Attack",
+    "moves": [
+      "Nf3",
+      "d5",
+      "g3"
+    ],
+    "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. Nf3 d5 2. g3 *",
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq - 0 2",
+    "idea": "Fianchetto early and construct a resilient kingside setup before unleashing a timed central break.",
+    "replies": [
+      {
+        "move": "Nf6",
+        "name": "Solid Symmetry",
+        "plan": "Develop comfortably and contest the center without rushing."
+      },
+      {
+        "move": "c5",
+        "name": "Expanded Center",
+        "plan": "Claim central space and fight actively against White's flank plan."
+      }
+    ]
+  }
+]
